@@ -4,3 +4,4 @@ On using GIS vector and other spatial data in R
 1. [GIS in R](http://www.nickeubank.com/gis-in-r/)
 1. [Claire Engel's materials](http://www.rpubs.com/cengel248)
 1. [Data Camp tutorial](https://www.datacamp.com/courses/working-with-geospatial-data-in-r)
+1. [Spatial Data Science with R](https://rspatial.org)
